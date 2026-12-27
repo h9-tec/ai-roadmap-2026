@@ -2,3 +2,10 @@
 .superpowers/
 .superpowers/
 .private/
+
+# Capstone local environment and results
+.venv/
+__pycache__/
+.pytest_cache/
+*.sqlite
+.env

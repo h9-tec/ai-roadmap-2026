@@ -15,7 +15,7 @@
 <circle cx="698.5" cy="150.0" r="8" fill="#ffffff" stroke="#eb6834" stroke-width="3.5"/>
 <text x="698.5" y="184.0" font-size="15" fill="#1c1f26" font-weight="700" text-anchor="middle">RAG</text>
 <circle cx="890.0" cy="150.0" r="8" fill="#ffffff" stroke="#eb6834" stroke-width="3.5"/>
-<text x="890.0" y="130.0" font-size="15" fill="#1c1f26" font-weight="700" text-anchor="middle">MCP &amp; A2A</text>
+<text x="890.0" y="130.0" font-size="15" fill="#1c1f26" font-weight="700" text-anchor="middle">MCP</text>
 <circle cx="1040.0" cy="150.0" r="12" fill="#ffffff" stroke="#1c1f26" stroke-width="4"/>
 <circle cx="1040.0" cy="150.0" r="6" fill="#1c1f26"/>
 <text x="1040.0" y="190.0" font-size="15" fill="#1c1f26" font-weight="800" text-anchor="middle">Docs Q&amp;A with citations</text>

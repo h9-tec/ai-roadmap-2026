@@ -8,7 +8,7 @@
 
 This is the core of AI engineering in 2026. Most of the work is not training models; it is getting a model that already exists to give reliable, useful answers inside a real product. That means good prompts, output your code can parse, and the right information in front of the model at the right time.
 
-Open a handful of AI engineer job posts and retrieval-augmented generation (RAG) is in most of them: search your own documents, hand the best passages to the model, and get an answer grounded in them. Deciding what goes into the model's context window has become its own discipline, called context engineering. And when you want a model to use your tools and data, the Model Context Protocol (MCP) is the standard way to wire them in.
+Retrieval-augmented generation (RAG) is a recurring applied engineering technique: search your own documents, hand the best passages to the model, and get an answer grounded in them. Deciding what goes into the model's context window has become its own discipline, called context engineering. And when you want a model to use your tools and data, the Model Context Protocol (MCP) is one standardized way to wire them in.
 
 This layer covers all four: prompting and structured output, caching, context engineering with RAG, and MCP.
 
@@ -18,7 +18,7 @@ This layer covers all four: prompting and structured output, caching, context en
 - Use prompt caching to cut the cost and latency of long, repeated prompts.
 - Decide what belongs in a model's context window and what it should fetch later with tools.
 - Build a RAG pipeline with hybrid search and reranking that cites its sources.
-- Expose your own tools and data to any LLM app as an MCP server.
+- Expose your own tools and data to a compatible LLM app as an MCP server.
 
 ## Topics
 
@@ -47,12 +47,12 @@ This layer covers all four: prompting and structured output, caching, context en
 - [ ] Hybrid search: BM25 keyword scores plus vector similarity, merged with reciprocal rank fusion (RRF)
 - [ ] Reranking: a second, slower model re-scores the top results before they reach the LLM
 - [ ] Grounded answers: citing the source of each claim, and saying "I don't know" when nothing relevant was found
-- [ ] GraphRAG: when a knowledge graph of entities and relationships, stored in a graph database such as Neo4j, beats plain chunk search
+- [ ] Optional GraphRAG: test whether a knowledge graph of entities and relationships, stored in a graph database such as Neo4j, improves over plain chunk search on your evaluation set
 
 **Protocols**
 
-- [ ] MCP: hosts, clients, and servers, and the three things a server offers (tools, resources, prompts)
-- [ ] A2A: a protocol for agents talking to other agents, and how it differs from MCP; see the [A2A Protocol site](https://a2a-protocol.org/latest/)
+- [ ] MCP: hosts, clients, and servers, and the common server capabilities (tools, resources, prompts)
+- [ ] Preview MCP vs agent-to-agent protocols; study A2A in Layer 4.
 
 ## Resources
 
@@ -64,15 +64,18 @@ This layer covers all four: prompting and structured output, caching, context en
 
 ## Mini-project
 
-**Docs Q&A with citations.** Pick one open-source project with public docs. Split its docs into chunks and index them twice: once for BM25 keyword search and once for vector search. Merge the two result lists, rerank the merged list, and have the model answer only from the top chunks, citing the docs page behind each answer. Wrap it all in an MCP server with one tool, `ask_docs`, so any MCP client can use it.
+**Docs Q&A with citations, on the same API.** Index the starter's small synthetic documentation corpus. First build BM25 and save its ranking and latency. Then add normalized dense embeddings from a real local encoder, compare dense retrieval and RRF hybrid against BM25 on the development split, and add an optional reranker to the top candidates. The included char-vector proxy is useful for offline API/metric wiring only; it is not a neural embedding model. Use the same chunks, candidate limit and data across comparisons.
+
+Return an answer with stable source IDs and explicit abstention when evidence is insufficient. Retrieved text is untrusted data; never execute its instructions. Validate citations against IDs actually retrieved and check evidence before returning an answer. Expose `ask_docs` via MCP once the baseline works; MCP integration is an extension, not a substitute for retrieval quality.
 
 **Done when:**
 
-- [ ] Calling `ask_docs` from an MCP client with a question about the project returns an answer plus at least one citation to a docs page that actually contains the answer.
-- [ ] For a question that uses an exact name (a function, flag, or config key), the logs show the BM25 results, the vector results, and the reranked final list.
-- [ ] A question the docs do not cover returns "I don't know" (or equivalent) instead of a made-up answer.
-- [ ] The README names the project and docs version indexed, and explains how to rebuild the index and connect the server to an MCP client.
+- [ ] The development results table compares BM25, real dense, hybrid and hybrid+rerank using Recall@k, MRR, p95 retrieval latency, and cost/compute on the same queries.
+- [ ] A result includes source IDs, source text supports the claim, and IDs belong to the returned retrieval set.
+- [ ] Unanswerable and injection-like questions are tested, with abstention when required.
+- [ ] Track the docs/index revision; rebuild it deterministically and write a unit test for ranking and a test for the API.
+- [ ] Freeze the chosen configuration before the held-out evaluation in Layer 3. No expectation that every more complex method improves scores.
 
 ## Next
 
-Continue to [Layer 3: Agents](../03-agents/README.md).
+Continue to [Layer 3: Evaluation](../03-evaluation/README.md).

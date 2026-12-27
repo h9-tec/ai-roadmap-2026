@@ -6,7 +6,7 @@
 
 ## Why this layer exists
 
-Read a few AI engineer job posts and the same basics show up every time: Python, SQL, Git, and building or calling web APIs. These are table stakes. Nobody will teach them to you on the job.
+Read a few AI engineer job posts and the same basics show up every time: Python, SQL, Git, and building or calling web APIs. These are table stakes. The goal is to become comfortable with them before building production AI applications.
 
 You do not need to train a model from scratch to build with LLMs. You do need a working picture of what happens inside one: text becomes tokens, tokens become vectors (embeddings), attention mixes them, and settings like temperature change what comes out. That picture is what lets you debug a bad answer later instead of guessing.
 
@@ -18,7 +18,7 @@ This layer gets you both: the everyday engineering tools and just enough model i
 - Query a SQLite or Postgres database with joins and aggregates.
 - Work in a Git repo with branches and pull requests.
 - Build a small FastAPI service with typed request and response models.
-- Explain tokens, embeddings, attention, and temperature in plain words.
+- Explain tokens, embeddings, attention, temperature, loss and the train/test split in plain words.
 
 ## Topics
 
@@ -41,6 +41,11 @@ This layer gets you both: the everyday engineering tools and just enough model i
 - [ ] Commit, branch, merge, and resolve a simple conflict
 - [ ] The pull request flow: push a branch, open a PR, review, merge
 
+**Testing and basic tooling**
+
+- [ ] Python exceptions, logging with request IDs, environment configuration, dependency pinning.
+- [ ] Unit tests with pytest; test a provider adapter with a fake response, a timeout and a failed request.
+
 **FastAPI & REST**
 
 - [ ] Routes and HTTP methods (`GET`, `POST`) and status codes
@@ -49,9 +54,17 @@ This layer gets you both: the everyday engineering tools and just enough model i
 - [ ] Auth headers and API keys kept in environment variables, not in code
 - [ ] Rate limits, and retrying failed calls with exponential backoff
 
+**Applied math and ML intuition**
+
+- [ ] Vectors, dot products, cosine similarity, matrix shapes; calculate a small example by hand.
+- [ ] Probability distributions, softmax, sampling, means and percentiles.
+- [ ] Supervised learning, train/validation/test splits, overfitting, loss and gradient descent; train a tiny classifier, report held-out precision/recall.
+- [ ] Distinguish training, fine-tuning and inference; understand why a model may generate an incorrect answer.
+- [ ] Self-supervised next-token training, cross-entropy, forward pass, logits and decoding; inspect token IDs and sample a small example.
+
 **LLM intuition**
 
-- [ ] Tokens: how text is split up, and why token counts drive cost and limits
+- [ ] Tokens: how text is split up, and why token counts drive cost and limits; inspect token IDs using a real tokenizer
 - [ ] Embeddings: words and passages as vectors, where similar meaning means nearby vectors
 - [ ] Attention: how each token looks at the other tokens to build context
 - [ ] Sampling settings: temperature and top-p, and what changes when you raise or lower them
@@ -66,14 +79,17 @@ This layer gets you both: the everyday engineering tools and just enough model i
 
 ## Mini-project
 
-**LLM proxy API.** Build a small FastAPI service that sits in front of one LLM provider (any provider with a free tier, or a local model). It exposes one async endpoint that forwards a prompt to the model and returns the answer, logs every request to SQLite, and retries failed calls with exponential backoff. Keep it in a Git repo with a README.
+**Typed API for the shared documentation assistant.** Start with the [capstone](../capstone/README.md), not a new repository. Run its offline mock provider, inspect the typed FastAPI endpoint, extend the provider adapter to support an open model through a local OpenAI-compatible server or optional external API. Retry only transient errors with bounded exponential backoff. Add a SQLite table that stores request ID, status, elapsed time and token counts when available. Do not store raw prompt or response content by default.
 
 **Done when:**
 
-- [ ] A `POST` request to `/chat` returns a model response, and a new row (time, prompt, response, latency) appears in the SQLite log table.
-- [ ] When the provider call fails or is rate limited, the logs show retries with growing wait times before the service gives up with a clear error.
-- [ ] A SQL query over the log table prints the number of requests and the average latency per day.
-- [ ] The code lives in a Git repo with at least one merged branch, and the README explains how to set the API key and run the service.
+- [ ] `POST /chat` returns a typed response; invalid requests return 422.
+- [ ] A test simulates a timeout and a retryable 429; a permanent 400 is not retried.
+- [ ] A query prints request counts and mean latency without storing user content.
+- [ ] A small notebook or script computes a dot product, softmax and held-out classifier metric.
+- [ ] The repo contains run instructions, tests and a versioned dependency file.
+
+Math/ML reference: [Google Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course). ML research requires additional study; see [specializations](../specializations/README.md).
 
 ## Next
 

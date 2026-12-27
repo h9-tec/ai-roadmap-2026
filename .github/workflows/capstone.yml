@@ -1,0 +1,34 @@
+name: offline-capstone
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: python scripts/check-roadmap.py
+      - run: pip install -r capstone/requirements-dev.txt
+      - run: python -m pytest -q
+        working-directory: capstone
+      - run: python -m app.benchmark --split dev --output /tmp/dev-report.json
+        working-directory: capstone
+      - run: docker build -t roadmap-capstone capstone
+      - run: |
+          docker run -d --name roadmap -p 127.0.0.1:8000:8000 roadmap-capstone
+          trap 'docker rm -f roadmap' EXIT
+          for attempt in $(seq 1 20); do
+            if curl -fsS http://127.0.0.1:8000/healthz; then break; fi
+            sleep 1
+          done
+          curl -fsS http://127.0.0.1:8000/healthz
+          curl -fsS -H 'Content-Type: application/json' -d '{"question":"Which API authentication header carries the API key?"}' http://127.0.0.1:8000/ask | python -c 'import json,sys; assert "auth" in json.load(sys.stdin)["citations"]'

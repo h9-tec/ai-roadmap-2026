@@ -1,0 +1,102 @@
+[
+  {
+    "id": "install",
+    "title": "Installing Nimbus",
+    "text": "Install Nimbus with pip install nimbus-lab; it requires Python 3.11 or later."
+  },
+  {
+    "id": "auth",
+    "title": "API authentication",
+    "text": "Send an API key in the X-Nimbus-Key header; do not put keys in query parameters."
+  },
+  {
+    "id": "timeout",
+    "title": "Request timeout",
+    "text": "The default request timeout is 12 seconds; set NIMBUS_TIMEOUT to override it."
+  },
+  {
+    "id": "retry",
+    "title": "Transient retries",
+    "text": "Nimbus retries HTTP 429 and 503 at most three times with exponential backoff."
+  },
+  {
+    "id": "rate",
+    "title": "Rate limits",
+    "text": "The demonstration account allows 60 requests per minute per API key."
+  },
+  {
+    "id": "storage",
+    "title": "Storage configuration",
+    "text": "Set NIMBUS_DB_PATH to choose the SQLite database file; the default is nimbus.sqlite."
+  },
+  {
+    "id": "logs",
+    "title": "Telemetry privacy",
+    "text": "By default Nimbus logs request IDs, status codes, and latency, not raw prompts or responses."
+  },
+  {
+    "id": "health",
+    "title": "Health endpoint",
+    "text": "The GET /healthz endpoint reports process liveness; readiness uses GET /readyz."
+  },
+  {
+    "id": "cache",
+    "title": "Cache expiration",
+    "text": "The response cache expires after 300 seconds and is isolated by tenant identifier."
+  },
+  {
+    "id": "backup",
+    "title": "Backups and restores",
+    "text": "Nightly snapshots are retained for 14 days; restore a snapshot using the nimbus restore command."
+  },
+  {
+    "id": "export",
+    "title": "Data export format",
+    "text": "The nimbus export command produces JSON Lines containing one document per line."
+  },
+  {
+    "id": "batch",
+    "title": "Batch processing",
+    "text": "Batch uploads accept at most 100 documents per request and reject files larger than 10 MiB."
+  },
+  {
+    "id": "encryption",
+    "title": "Storage encryption",
+    "text": "Nimbus encrypts stored documents using AES-256; manage keys through the deployment secret store."
+  },
+  {
+    "id": "index",
+    "title": "Index updates",
+    "text": "The nimbus reindex command builds a new index version and swaps it in after validation."
+  },
+  {
+    "id": "quota",
+    "title": "Storage quota",
+    "text": "The test workspace has a storage quota of 2 GiB; writes return a quota error when exceeded."
+  },
+  {
+    "id": "roles",
+    "title": "Workspace roles",
+    "text": "The viewer role can search and read documents; the editor role can also upload and delete documents."
+  },
+  {
+    "id": "upgrade",
+    "title": "Version upgrades",
+    "text": "Before a version upgrade, take a snapshot and run the migration checker; downgrade requires restoring the snapshot."
+  },
+  {
+    "id": "metrics",
+    "title": "Monitoring metrics",
+    "text": "Nimbus publishes request latency histograms and error counts at GET /metrics."
+  },
+  {
+    "id": "region",
+    "title": "Deployment region",
+    "text": "The lab deployment operates only in the eu-west demonstration region."
+  },
+  {
+    "id": "language",
+    "title": "Supported input languages",
+    "text": "The demonstration tokenizer accepts English and Arabic text; document OCR is not included."
+  }
+]

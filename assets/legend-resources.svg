@@ -2,7 +2,7 @@
 <rect width="1280" height="150" fill="#f1f2ec"/>
 <g font-family="'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', sans-serif" fill="#1c1f26">
 <text x="64.0" y="66.0" font-size="32" fill="#1c1f26" font-weight="800" text-anchor="start">Every stop, one list</text>
-<text x="64.0" y="96.0" font-size="15" fill="#555a66" font-weight="400" text-anchor="start">All resources from the five lines, verified live. Add one through CONTRIBUTING.md.</text>
+<text x="64.0" y="96.0" font-size="15" fill="#555a66" font-weight="400" text-anchor="start">Curated reading for the five layers. Check links before contributing.</text>
 <circle cx="860.0" cy="75.0" r="17" fill="#2a78d6"/>
 <text x="860.0" y="81.5" font-size="18" fill="#ffffff" font-weight="800" text-anchor="middle">1</text>
 <path d="M877.0 75.0 L916.0 75.0" fill="none" stroke="#2a78d6" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
