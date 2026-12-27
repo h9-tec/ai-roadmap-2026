@@ -7,7 +7,7 @@
 <text x="150.0" y="100.0" font-size="15" fill="#555a66" font-weight="400" text-anchor="start">6 weeks at 10 hrs/week. Cost, latency, safety, and reliability: where a demo becomes a product.</text>
 <path d="M64.0 150.0 L1040.0 150.0" fill="none" stroke="#6250d6" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="124.0" cy="150.0" r="8" fill="#ffffff" stroke="#6250d6" stroke-width="3.5"/>
-<text x="124.0" y="130.0" font-size="15" fill="#1c1f26" font-weight="700" text-anchor="middle">Fine-tuning</text>
+<text x="124.0" y="130.0" font-size="15" fill="#1c1f26" font-weight="700" text-anchor="middle">Docker &amp; tests</text>
 <circle cx="315.5" cy="150.0" r="8" fill="#ffffff" stroke="#6250d6" stroke-width="3.5"/>
 <text x="315.5" y="184.0" font-size="15" fill="#1c1f26" font-weight="700" text-anchor="middle">Inference</text>
 <circle cx="507.0" cy="150.0" r="8" fill="#ffffff" stroke="#6250d6" stroke-width="3.5"/>

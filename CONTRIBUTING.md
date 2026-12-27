@@ -27,13 +27,14 @@ Pattern: bold linked title, then em dash, then `type · ~time · one line why.`
 
 ## Before opening a PR
 
-Run the link checker and make sure every line is `OK`:
+Run the local roadmap validator and the external link checker. Investigate any non-OK result; 403 or rate limiting may require a manual check rather than indicating a dead URL.
 
 ```
+python scripts/check-roadmap.py
 scripts/check-links.sh
 ```
 
-Output is `STATUS<TAB>FILE<TAB>URL`; statuses are `OK`, `DEAD`, `SOFT404`, `MISSING`.
+Output is `STATUS<TAB>FILE<TAB>URL` (HTTP links include an additional status-code field). Statuses: `OK`, `DEAD`, `SOFT404`, `MISSING`, and `UNVERIFIED`. A non-OK result needs review; it does not always mean the resource is dead.
 
 ## License
 
@@ -41,4 +42,4 @@ Contributions are released under [CC BY 4.0](LICENSE).
 
 ## Images
 
-The SVGs under `assets/` are generated from a script kept outside this repo. To change a station name, a colour, or a chart value, open an issue describing the change and it will be regenerated.
+Keep SVG station names, layer order, colors and figures synchronized with the Markdown. Render changed SVGs before opening a PR. For capstone changes run the offline tests and development benchmark; do not tune on the frozen test split.

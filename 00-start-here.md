@@ -2,46 +2,45 @@
 
 ## Who this is for
 
-This roadmap is for people who can already program and want to become AI engineers: people who build products on top of existing models, not people who train models from scratch. You might be a student, a backend or web developer, or a data analyst moving into AI work.
+This roadmap is for people who already write small programs and want to become applied AI engineers. You might be a student, backend developer, or analyst. It does not teach programming from absolute zero or qualify you to train frontier models.
 
 ## Prerequisites
 
-- You can write small programs in any programming language. Layer 1 brings you up to speed on Python.
-- You can read technical English. Most docs, papers, and courses are in English.
-- You have about 10 hours a week. Every layer's time budget assumes this.
+- Write a small program with functions, loops and collections in any language; read a stack trace.
+- Read technical English.
+- Budget ~10 hours/week and use a laptop with Python 3.11+; no GPU or paid account is required for the offline starter.
+- If programming is new to you, first complete [CS50P](https://cs50.harvard.edu/python/) or equivalent. Build a command-line program that reads JSON, validates inputs and writes results to a file, with three tests.
 
 ## How to study
 
-Study project-first:
+1. Read the objectives and resource(s) that address your current blocker.
+2. Extend the same [capstone starter](capstone/README.md) rather than making five unrelated demos.
+3. Run the tests and fixed benchmark before and after each change. Record configuration, dataset version, quality, time and cost; do not tune on the held-out set.
+4. Keep your repo public only if it contains no private data, API keys or proprietary documents. Record tradeoffs, failures and why you chose your architecture.
 
-1. Skim the layer's resources so you know what is in them.
-2. Build the layer's mini-project.
-3. When you get stuck, go back to the resources for the part you need.
-
-Keep a public repo of your mini-projects. Each one builds on the last, and together they show employers what you can do.
+Use the starter's offline mode for a reproducible baseline. The deterministic fixture is not a trained model; replace components with real local or hosted models as you learn. Check usage caps before any cloud calls.
 
 ## 12-week sample plan
 
-<img src="assets/planner.svg" alt="12-week journey: weeks 1 to 2 Foundations, 3 to 5 LLM Engineering, 6 to 7 Evaluation, 8 to 9 Agents, 10 to 12 Production, with a milestone at the end of each" width="100%">
+<img src="assets/planner.svg" alt="12-week plan: Foundations, LLM Engineering, Evaluation, Agents, Production" width="100%">
 
-This plan is a compressed, near full-time path. It moves at roughly double the pace of the layer time budgets (about 25 weeks at ~10 hrs/week), so plan on about 20 hours a week.
+Accelerated option for experienced programmers, around 20–22 hours/week (~250 total). The normal path follows exactly the same order.
 
-Layer 4 (Evaluation) comes before Layer 3 here, so every later project ships with evals.
-
-| Week | Layer | Milestone |
+| Weeks | Layer | Milestone |
 |---|---|---|
-| 1-2 | 1. Foundations | LLM proxy API |
-| 3-5 | 2. LLM Engineering | Docs Q&A with citations |
-| 6-7 | 4. Evaluation | Eval suite for the docs Q&A |
-| 8-9 | 3. Agents | Research agent with a sandbox |
-| 10-12 | 5. Production (LLMOps) | Research agent deployed with guardrails |
+| 1–2 | 1. Foundations | Typed API, tests and logs |
+| 3–5 | 2. LLM Engineering | BM25 baseline, dense/hybrid experiments, citations |
+| 6–7 | 3. Evaluation | Develop, calibrate and freeze evaluation |
+| 8–9 | 4. Agents | Compare bounded agent against non-agent workflow |
+| 10–12 | 5. Production | Reproducible container, load test, safe release |
 
 ## If you already know…
 
 | You already… | Start at |
 |---|---|
-| Know Python, SQL, Git, and a web framework | [Layer 2](02-llm-engineering/README.md) |
-| Have shipped a RAG app | [Layer 3](03-agents/README.md), but do [Layer 4](04-evaluation/README.md) first |
-| Are a backend or SRE engineer | Layers [2](02-llm-engineering/README.md), [4](04-evaluation/README.md), and [5](05-production/README.md) |
+| Know Python, SQL, Git and a web framework | [Layer 2](02-llm-engineering/README.md) |
+| Have shipped a RAG app | [Layer 3](03-evaluation/README.md), before agents |
+| Have a tested RAG service with reliable evals | [Layer 4](04-agents/README.md) |
+| Want to train or research models | [Optional specializations](specializations/README.md), in addition to this path |
 
-Ready? Go to [Layer 1: Foundations](01-foundations/README.md).
+Ready? Go to [Layer 1](01-foundations/README.md).

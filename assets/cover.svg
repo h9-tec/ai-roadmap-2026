@@ -3,7 +3,7 @@
 <g font-family="'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', sans-serif" fill="#1c1f26">
 <text x="64.0" y="118.0" font-size="74" fill="#1c1f26" font-weight="800" text-anchor="start">AI Roadmap</text>
 <text x="64.0" y="196.0" font-size="74" fill="#1c1f26" font-weight="800" text-anchor="start">2026</text>
-<text x="64.0" y="246.0" font-size="23" fill="#555a66" font-weight="400" text-anchor="start">From zero to AI engineer. Five lines, one route.</text>
+<text x="64.0" y="246.0" font-size="23" fill="#555a66" font-weight="400" text-anchor="start">From developer to applied AI engineer.</text>
 <circle cx="78.0" cy="296.0" r="12" fill="#2a78d6"/>
 <text x="78.0" y="301.4" font-size="15" fill="#ffffff" font-weight="800" text-anchor="middle">1</text>
 <text x="102.0" y="302.0" font-size="16" fill="#1c1f26" font-weight="700" text-anchor="start">Foundations</text>
@@ -14,12 +14,12 @@
 <text x="246.4" y="332.0" font-size="13" fill="#9196a0" font-weight="400" text-anchor="start">6 weeks</text>
 <circle cx="78.0" cy="356.0" r="12" fill="#1baf7a"/>
 <text x="78.0" y="361.4" font-size="15" fill="#ffffff" font-weight="800" text-anchor="middle">3</text>
-<text x="102.0" y="362.0" font-size="16" fill="#1c1f26" font-weight="700" text-anchor="start">Agents</text>
-<text x="165.8" y="362.0" font-size="13" fill="#9196a0" font-weight="400" text-anchor="start">5 weeks</text>
+<text x="102.0" y="362.0" font-size="16" fill="#1c1f26" font-weight="700" text-anchor="start">Evaluation</text>
+<text x="201.6" y="362.0" font-size="13" fill="#9196a0" font-weight="400" text-anchor="start">4 weeks</text>
 <circle cx="78.0" cy="386.0" r="12" fill="#eda100"/>
 <text x="78.0" y="391.4" font-size="15" fill="#ffffff" font-weight="800" text-anchor="middle">4</text>
-<text x="102.0" y="392.0" font-size="16" fill="#1c1f26" font-weight="700" text-anchor="start">Evaluation</text>
-<text x="201.6" y="392.0" font-size="13" fill="#9196a0" font-weight="400" text-anchor="start">4 weeks</text>
+<text x="102.0" y="392.0" font-size="16" fill="#1c1f26" font-weight="700" text-anchor="start">Agents</text>
+<text x="165.8" y="392.0" font-size="13" fill="#9196a0" font-weight="400" text-anchor="start">5 weeks</text>
 <circle cx="78.0" cy="416.0" r="12" fill="#6250d6"/>
 <text x="78.0" y="421.4" font-size="15" fill="#ffffff" font-weight="800" text-anchor="middle">5</text>
 <text x="102.0" y="422.0" font-size="16" fill="#1c1f26" font-weight="700" text-anchor="start">Production (LLMOps)</text>
@@ -36,9 +36,9 @@
 <circle cx="810.0" cy="330.0" r="7" fill="#ffffff" stroke="#1c1f26" stroke-width="3.5"/>
 <text x="820.0" y="316.0" font-size="15" fill="#1c1f26" font-weight="700" text-anchor="start" transform="rotate(-45 820.0 316.0)">RAG</text>
 <circle cx="930.0" cy="280.0" r="7" fill="#ffffff" stroke="#1c1f26" stroke-width="3.5"/>
-<text x="940.0" y="266.0" font-size="15" fill="#1c1f26" font-weight="700" text-anchor="start" transform="rotate(-45 940.0 266.0)">Agents</text>
+<text x="940.0" y="266.0" font-size="15" fill="#1c1f26" font-weight="700" text-anchor="start" transform="rotate(-45 940.0 266.0)">Evals</text>
 <circle cx="1050.0" cy="230.0" r="7" fill="#ffffff" stroke="#1c1f26" stroke-width="3.5"/>
-<text x="1060.0" y="216.0" font-size="15" fill="#1c1f26" font-weight="700" text-anchor="start" transform="rotate(-45 1060.0 216.0)">Evals</text>
+<text x="1060.0" y="216.0" font-size="15" fill="#1c1f26" font-weight="700" text-anchor="start" transform="rotate(-45 1060.0 216.0)">Agents</text>
 <circle cx="1170.0" cy="180.0" r="11" fill="#ffffff" stroke="#1c1f26" stroke-width="4"/>
 <circle cx="1170.0" cy="180.0" r="5" fill="#1c1f26"/>
 <text x="1170.0" y="150.0" font-size="16" fill="#1c1f26" font-weight="800" text-anchor="middle">Ship it</text>

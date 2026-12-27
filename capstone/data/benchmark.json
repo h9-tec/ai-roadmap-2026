@@ -1,0 +1,532 @@
+[
+  {
+    "id": "auth-1",
+    "family": "auth",
+    "split": "dev",
+    "question": "Which API authentication header carries the API key?",
+    "relevant_ids": [
+      "auth"
+    ],
+    "expected_support": "X-Nimbus-Key",
+    "answerable": true
+  },
+  {
+    "id": "auth-2",
+    "family": "auth",
+    "split": "dev",
+    "question": "Where send the key for authentication?",
+    "relevant_ids": [
+      "auth"
+    ],
+    "expected_support": "X-Nimbus-Key",
+    "answerable": true
+  },
+  {
+    "id": "billing-1",
+    "family": "billing",
+    "split": "dev",
+    "question": "How request a refund for subscription?",
+    "relevant_ids": [],
+    "expected_support": null,
+    "answerable": false
+  },
+  {
+    "id": "health-1",
+    "family": "health",
+    "split": "dev",
+    "question": "Which health endpoint reports liveness?",
+    "relevant_ids": [
+      "health"
+    ],
+    "expected_support": "/healthz",
+    "answerable": true
+  },
+  {
+    "id": "health-2",
+    "family": "health",
+    "split": "dev",
+    "question": "Which readiness endpoint is supported?",
+    "relevant_ids": [
+      "health"
+    ],
+    "expected_support": "/readyz",
+    "answerable": true
+  },
+  {
+    "id": "install-1",
+    "family": "install",
+    "split": "dev",
+    "question": "How install Nimbus package?",
+    "relevant_ids": [
+      "install"
+    ],
+    "expected_support": "pip install nimbus-lab",
+    "answerable": true
+  },
+  {
+    "id": "install-2",
+    "family": "install",
+    "split": "dev",
+    "question": "Which Python version required for installation?",
+    "relevant_ids": [
+      "install"
+    ],
+    "expected_support": "Python 3.11",
+    "answerable": true
+  },
+  {
+    "id": "logs-1",
+    "family": "logs",
+    "split": "dev",
+    "question": "Does telemetry log raw prompts?",
+    "relevant_ids": [
+      "logs"
+    ],
+    "expected_support": "not raw prompts",
+    "answerable": true
+  },
+  {
+    "id": "logs-2",
+    "family": "logs",
+    "split": "dev",
+    "question": "Which request metadata does Nimbus log?",
+    "relevant_ids": [
+      "logs"
+    ],
+    "expected_support": "request IDs",
+    "answerable": true
+  },
+  {
+    "id": "mobile-1",
+    "family": "mobile",
+    "split": "dev",
+    "question": "Does Nimbus have Android native client?",
+    "relevant_ids": [],
+    "expected_support": null,
+    "answerable": false
+  },
+  {
+    "id": "pricing-1",
+    "family": "pricing",
+    "split": "dev",
+    "question": "What is the enterprise annual price in dollars?",
+    "relevant_ids": [],
+    "expected_support": null,
+    "answerable": false
+  },
+  {
+    "id": "rate-1",
+    "family": "rate",
+    "split": "dev",
+    "question": "What rate limits apply to demonstration accounts?",
+    "relevant_ids": [
+      "rate"
+    ],
+    "expected_support": "60 requests",
+    "answerable": true
+  },
+  {
+    "id": "rate-2",
+    "family": "rate",
+    "split": "dev",
+    "question": "How many requests per minute per API key?",
+    "relevant_ids": [
+      "rate"
+    ],
+    "expected_support": "60 requests",
+    "answerable": true
+  },
+  {
+    "id": "retry-1",
+    "family": "retry",
+    "split": "dev",
+    "question": "Which HTTP statuses trigger retries?",
+    "relevant_ids": [
+      "retry"
+    ],
+    "expected_support": "429 and 503",
+    "answerable": true
+  },
+  {
+    "id": "retry-2",
+    "family": "retry",
+    "split": "dev",
+    "question": "How many transient retries are allowed?",
+    "relevant_ids": [
+      "retry"
+    ],
+    "expected_support": "three times",
+    "answerable": true
+  },
+  {
+    "id": "storage-1",
+    "family": "storage",
+    "split": "dev",
+    "question": "How configure the storage database file?",
+    "relevant_ids": [
+      "storage"
+    ],
+    "expected_support": "NIMBUS_DB_PATH",
+    "answerable": true
+  },
+  {
+    "id": "storage-2",
+    "family": "storage",
+    "split": "dev",
+    "question": "What default SQLite file used for storage?",
+    "relevant_ids": [
+      "storage"
+    ],
+    "expected_support": "nimbus.sqlite",
+    "answerable": true
+  },
+  {
+    "id": "timeout-1",
+    "family": "timeout",
+    "split": "dev",
+    "question": "Default request timeout seconds?",
+    "relevant_ids": [
+      "timeout"
+    ],
+    "expected_support": "12 seconds",
+    "answerable": true
+  },
+  {
+    "id": "timeout-2",
+    "family": "timeout",
+    "split": "dev",
+    "question": "Which environment setting overrides request timeout?",
+    "relevant_ids": [
+      "timeout"
+    ],
+    "expected_support": "NIMBUS_TIMEOUT",
+    "answerable": true
+  },
+  {
+    "id": "weather-1",
+    "family": "weather",
+    "split": "dev",
+    "question": "What is tomorrow's weather in Antarctica?",
+    "relevant_ids": [],
+    "expected_support": null,
+    "answerable": false
+  },
+  {
+    "id": "backup-1",
+    "family": "backup",
+    "split": "test",
+    "question": "How long are nightly backup snapshots retained?",
+    "relevant_ids": [
+      "backup"
+    ],
+    "expected_support": "14 days",
+    "answerable": true
+  },
+  {
+    "id": "backup-2",
+    "family": "backup",
+    "split": "test",
+    "question": "Which command restores a snapshot?",
+    "relevant_ids": [
+      "backup"
+    ],
+    "expected_support": "nimbus restore",
+    "answerable": true
+  },
+  {
+    "id": "batch-1",
+    "family": "batch",
+    "split": "test",
+    "question": "How many documents per batch request?",
+    "relevant_ids": [
+      "batch"
+    ],
+    "expected_support": "100 documents",
+    "answerable": true
+  },
+  {
+    "id": "batch-2",
+    "family": "batch",
+    "split": "test",
+    "question": "Maximum batch upload file size?",
+    "relevant_ids": [
+      "batch"
+    ],
+    "expected_support": "10 MiB",
+    "answerable": true
+  },
+  {
+    "id": "cache-1",
+    "family": "cache",
+    "split": "test",
+    "question": "How long does the response cache last?",
+    "relevant_ids": [
+      "cache"
+    ],
+    "expected_support": "300 seconds",
+    "answerable": true
+  },
+  {
+    "id": "cache-2",
+    "family": "cache",
+    "split": "test",
+    "question": "What isolates cache entries between tenants?",
+    "relevant_ids": [
+      "cache"
+    ],
+    "expected_support": "tenant identifier",
+    "answerable": true
+  },
+  {
+    "id": "calendar-1",
+    "family": "calendar",
+    "split": "test",
+    "question": "What is the calendar integration scheduling URL?",
+    "relevant_ids": [],
+    "expected_support": null,
+    "answerable": false
+  },
+  {
+    "id": "encryption-1",
+    "family": "encryption",
+    "split": "test",
+    "question": "Which encryption algorithm secures stored documents?",
+    "relevant_ids": [
+      "encryption"
+    ],
+    "expected_support": "AES-256",
+    "answerable": true
+  },
+  {
+    "id": "encryption-2",
+    "family": "encryption",
+    "split": "test",
+    "question": "Where are encryption keys managed?",
+    "relevant_ids": [
+      "encryption"
+    ],
+    "expected_support": "secret store",
+    "answerable": true
+  },
+  {
+    "id": "export-1",
+    "family": "export",
+    "split": "test",
+    "question": "What format does nimbus export produce?",
+    "relevant_ids": [
+      "export"
+    ],
+    "expected_support": "JSON Lines",
+    "answerable": true
+  },
+  {
+    "id": "export-2",
+    "family": "export",
+    "split": "test",
+    "question": "Which command exports documents as JSON Lines?",
+    "relevant_ids": [
+      "export"
+    ],
+    "expected_support": "nimbus export",
+    "answerable": true
+  },
+  {
+    "id": "exportxml-1",
+    "family": "exportxml",
+    "split": "test",
+    "question": "Does Nimbus support export to XML files?",
+    "relevant_ids": [],
+    "expected_support": null,
+    "answerable": false
+  },
+  {
+    "id": "gpu-1",
+    "family": "gpu",
+    "split": "test",
+    "question": "What GPU model is included for training?",
+    "relevant_ids": [],
+    "expected_support": null,
+    "answerable": false
+  },
+  {
+    "id": "index-1",
+    "family": "index",
+    "split": "test",
+    "question": "Which command rebuilds the search index?",
+    "relevant_ids": [
+      "index"
+    ],
+    "expected_support": "nimbus reindex",
+    "answerable": true
+  },
+  {
+    "id": "index-2",
+    "family": "index",
+    "split": "test",
+    "question": "When does reindex swap the new index in?",
+    "relevant_ids": [
+      "index"
+    ],
+    "expected_support": "after validation",
+    "answerable": true
+  },
+  {
+    "id": "language-1",
+    "family": "language",
+    "split": "test",
+    "question": "Which input languages does the demonstration tokenizer accept?",
+    "relevant_ids": [
+      "language"
+    ],
+    "expected_support": "English and Arabic",
+    "answerable": true
+  },
+  {
+    "id": "language-2",
+    "family": "language",
+    "split": "test",
+    "question": "Is document OCR included in the language features?",
+    "relevant_ids": [
+      "language"
+    ],
+    "expected_support": "OCR is not included",
+    "answerable": true
+  },
+  {
+    "id": "license-1",
+    "family": "license",
+    "split": "test",
+    "question": "What license agreement applies to commercial redistribution?",
+    "relevant_ids": [],
+    "expected_support": null,
+    "answerable": false
+  },
+  {
+    "id": "metrics-1",
+    "family": "metrics",
+    "split": "test",
+    "question": "Where can monitoring metrics be scraped?",
+    "relevant_ids": [
+      "metrics"
+    ],
+    "expected_support": "/metrics",
+    "answerable": true
+  },
+  {
+    "id": "metrics-2",
+    "family": "metrics",
+    "split": "test",
+    "question": "Which histograms are published for requests?",
+    "relevant_ids": [
+      "metrics"
+    ],
+    "expected_support": "request latency histograms",
+    "answerable": true
+  },
+  {
+    "id": "quota-1",
+    "family": "quota",
+    "split": "test",
+    "question": "What storage quota applies to the test workspace?",
+    "relevant_ids": [
+      "quota"
+    ],
+    "expected_support": "2 GiB",
+    "answerable": true
+  },
+  {
+    "id": "quota-2",
+    "family": "quota",
+    "split": "test",
+    "question": "What happens when storage quota is exceeded?",
+    "relevant_ids": [
+      "quota"
+    ],
+    "expected_support": "quota error",
+    "answerable": true
+  },
+  {
+    "id": "region-1",
+    "family": "region",
+    "split": "test",
+    "question": "Which region hosts the lab deployment?",
+    "relevant_ids": [
+      "region"
+    ],
+    "expected_support": "eu-west",
+    "answerable": true
+  },
+  {
+    "id": "region-2",
+    "family": "region",
+    "split": "test",
+    "question": "Where does Nimbus operate its demonstration deployments?",
+    "relevant_ids": [
+      "region"
+    ],
+    "expected_support": "eu-west",
+    "answerable": true
+  },
+  {
+    "id": "roles-1",
+    "family": "roles",
+    "split": "test",
+    "question": "What permissions does the viewer role grant?",
+    "relevant_ids": [
+      "roles"
+    ],
+    "expected_support": "viewer role",
+    "answerable": true
+  },
+  {
+    "id": "roles-2",
+    "family": "roles",
+    "split": "test",
+    "question": "Which workspace role can upload documents?",
+    "relevant_ids": [
+      "roles"
+    ],
+    "expected_support": "editor role",
+    "answerable": true
+  },
+  {
+    "id": "sla-1",
+    "family": "sla",
+    "split": "test",
+    "question": "What contractual uptime SLA does Nimbus provide?",
+    "relevant_ids": [],
+    "expected_support": null,
+    "answerable": false
+  },
+  {
+    "id": "sso-1",
+    "family": "sso",
+    "split": "test",
+    "question": "How configure SAML single sign on?",
+    "relevant_ids": [],
+    "expected_support": null,
+    "answerable": false
+  },
+  {
+    "id": "upgrade-1",
+    "family": "upgrade",
+    "split": "test",
+    "question": "What steps are needed before a version upgrade?",
+    "relevant_ids": [
+      "upgrade"
+    ],
+    "expected_support": "migration checker",
+    "answerable": true
+  },
+  {
+    "id": "upgrade-2",
+    "family": "upgrade",
+    "split": "test",
+    "question": "How does a downgrade restore prior version state?",
+    "relevant_ids": [
+      "upgrade"
+    ],
+    "expected_support": "restoring the snapshot",
+    "answerable": true
+  }
+]
