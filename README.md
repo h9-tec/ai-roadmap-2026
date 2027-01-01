@@ -1,7 +1,7 @@
-# AI Roadmap 2026
+# AI Roadmap 2027
 
 <p align="center">
-  <img src="assets/cover.svg" alt="AI Roadmap 2026: from software developer to applied LLM engineer in five layers" width="100%">
+  <img src="assets/cover.svg" alt="AI Roadmap 2027: from software developer to applied LLM engineer in five layers" width="100%">
 </p>
 
 <p align="center">
