@@ -1,6 +1,6 @@
 # Reference offline baseline
 
-Recorded 2026-12-27, Python 3.12.16 on a local x86_64 CPU. These are deterministic synthetic learning-fixture results, not model accuracy or production latency. The test split is public and therefore not a blind third-party benchmark. No LLM provider calls were made.
+Recorded 2027-12-27, Python 3.12.16 on a local x86_64 CPU. These are deterministic synthetic learning-fixture results, not model accuracy or production latency. The test split is public and therefore not a blind third-party benchmark. No LLM provider calls were made.
 
 Corpus SHA256: `b96861d9dc2637496e0313e23ffacc96cba048b119c8f5a52cf8fabb85df2748`
 
