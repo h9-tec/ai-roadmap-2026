@@ -6,7 +6,7 @@
 
 ## Why this layer exists
 
-This is the core of AI engineering in 2026. Most of the work is not training models; it is getting a model that already exists to give reliable, useful answers inside a real product. That means good prompts, output your code can parse, and the right information in front of the model at the right time.
+This is the core of AI engineering in 2027. Most of the work is not training models; it is getting a model that already exists to give reliable, useful answers inside a real product. That means good prompts, output your code can parse, and the right information in front of the model at the right time.
 
 Retrieval-augmented generation (RAG) is a recurring applied engineering technique: search your own documents, hand the best passages to the model, and get an answer grounded in them. Deciding what goes into the model's context window has become its own discipline, called context engineering. And when you want a model to use your tools and data, the Model Context Protocol (MCP) is one standardized way to wire them in.
 
