@@ -53,8 +53,8 @@ Also linked from this layer's Topics:
 
 ## Market and careers
 
-- [LinkedIn Jobs on the Rise 2026 US](https://www.linkedin.com/pulse/linkedin-jobs-rise-2026-25-fastest-growing-roles-us-linkedin-news-dlb1c/)
-- [LinkedIn AI Talent Divide, 2026](https://news.linkedin.com/2026/new-linkedin-research-finds-women-account-for-just-26-percent-of-ai-hires-as-ai-jobs-surge)
+- [LinkedIn Jobs on the Rise 2027 US](https://www.linkedin.com/pulse/linkedin-jobs-rise-2027-25-fastest-growing-roles-us-linkedin-news-dlb1c/)
+- [LinkedIn AI Talent Divide, 2027](https://news.linkedin.com/2027/new-linkedin-research-finds-women-account-for-just-26-percent-of-ai-hires-as-ai-jobs-surge)
 - [Lightcast on FDE demand](https://lightcast.io/resources/blog/forward-deployed-engineer-ai-job)
 - [GulfTalent research](https://www.gulftalent.com/resources/employment-news/hiring-for-ai-accelerates-in-the-gulf-103)
 - [Palantir's 2019 role guide](https://blog.palantir.com/dev-versus-delta-demystifying-engineering-roles-at-palantir-ad44c2a6e87)
