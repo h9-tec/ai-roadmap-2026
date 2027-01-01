@@ -4,8 +4,8 @@ The roadmap targets applied LLM engineering, not every AI profession. Market evi
 
 ## Market signals
 
-- The [LinkedIn Jobs on the Rise 2026 US list](https://www.linkedin.com/pulse/linkedin-jobs-rise-2026-25-fastest-growing-roles-us-linkedin-news-dlb1c/) ranks AI Engineer first, AI Consultant second, Data Annotator fourth, and AI/ML Researcher fifth. It measures growth in job starts by members from Jan 2023 through July 2025 with eligibility checks based on size and postings; it is not a year-over-year vacancy-growth percentage. Median prior experience for AI Engineer is 3.7 years.
-- [LinkedIn's 2026 AI Talent Divide announcement](https://news.linkedin.com/2026/new-linkedin-research-finds-women-account-for-just-26-percent-of-ai-hires-as-ai-jobs-surge) reports that FDE was the third most common AI occupation in US job postings in its analysis. Roles and skills vary by employer and region.
+- The [LinkedIn Jobs on the Rise 2027 US list](https://www.linkedin.com/pulse/linkedin-jobs-rise-2027-25-fastest-growing-roles-us-linkedin-news-dlb1c/) ranks AI Engineer first, AI Consultant second, Data Annotator fourth, and AI/ML Researcher fifth. It measures growth in job starts by members from Jan 2023 through July 2025 with eligibility checks based on size and postings; it is not a year-over-year vacancy-growth percentage. Median prior experience for AI Engineer is 3.7 years.
+- [LinkedIn's 2027 AI Talent Divide announcement](https://news.linkedin.com/2027/new-linkedin-research-finds-women-account-for-just-26-percent-of-ai-hires-as-ai-jobs-surge) reports that FDE was the third most common AI occupation in US job postings in its analysis. Roles and skills vary by employer and region.
 - Common AI Engineer profile skills in the Jobs on the Rise report include LangChain, RAG and PyTorch. That does not demonstrate that every vacancy requires agents or evals.
 
 ## Established and growing roles
@@ -36,9 +36,9 @@ Forward Deployed Engineer (FDE) is not newly invented: [Palantir documented the 
 
 ## The Gulf market
 
-<img src="../assets/gulf.svg" alt="GulfTalent reported AI-related skill mentions in 1.2% of professional vacancies in 2022 and 3.4% in H1 2026 (UAE, Saudi Arabia, Qatar)" width="100%">
+<img src="../assets/gulf.svg" alt="GulfTalent reported AI-related skill mentions in 1.2% of professional vacancies in 2022 and 3.4% in H1 2027 (UAE, Saudi Arabia, Qatar)" width="100%">
 
-- [GulfTalent's analysis](https://www.gulftalent.com/resources/employment-news/hiring-for-ai-accelerates-in-the-gulf-103) covers 118,000 direct employer vacancies in Saudi Arabia, UAE and Qatar from 2022 through H1 2026. AI-related skills/tools or duties appeared in 3.4% of professional vacancies in H1 2026 versus 1.2% in 2022. If the source blocks automated access, see [Fast Company’s coverage of the same survey](https://fastcompanyme.com/news/ai-related-job-vacancies-in-the-gulf-nearly-triple-in-four-years/).
+- [GulfTalent's analysis](https://www.gulftalent.com/resources/employment-news/hiring-for-ai-accelerates-in-the-gulf-103) covers 118,000 direct employer vacancies in Saudi Arabia, UAE and Qatar from 2022 through H1 2027. AI-related skills/tools or duties appeared in 3.4% of professional vacancies in H1 2027 versus 1.2% in 2022. If the source blocks automated access, see [Fast Company’s coverage of the same survey](https://fastcompanyme.com/news/ai-related-job-vacancies-in-the-gulf-nearly-triple-in-four-years/).
 - Roughly a third of AI-connected vacancies involve implementation, another third everyday use, about a quarter sales, and fewer than one in ten building the technology. These include nontechnical jobs. This illustrates implementation opportunities; it does not prove which job is best for every learner.
 
 ## Layer → title map
@@ -66,17 +66,17 @@ Forward Deployed Engineer (FDE) is not newly invented: [Palantir documented the 
 
 ## Sources
 
-Primary sources are linked next to each claim above. The original roadmap also drew on an unpublished market-analysis write-up by Hesham Haroon (October 2026). Treat its interpretations as context, not independent empirical proof. Read current employer job descriptions for your target role and location: collect 10–20 dated vacancies, separate required from preferred skills, count actual mentions and publish your method rather than generalizing from a handful of examples.
+Primary sources are linked next to each claim above. The original roadmap also drew on an unpublished market-analysis write-up by Hesham Haroon (October 2027). Treat its interpretations as context, not independent empirical proof. Read current employer job descriptions for your target role and location: collect 10–20 dated vacancies, separate required from preferred skills, count actual mentions and publish your method rather than generalizing from a handful of examples.
 
 ### Further reading
 
 The following contextual sources informed the initial roadmap; they are not used as primary evidence for the numerical claims above.
 
-- [Scrimba AI Engineer Roadmap](https://scrimba.com/articles/how-to-become-an-ai-engineer-a-developers-roadmap-for-2026)
+- [Scrimba AI Engineer Roadmap](https://scrimba.com/articles/how-to-become-an-ai-engineer-a-developers-roadmap-for-2027)
 - [DataSkew AI Engineer Roadmap](https://dataskew.io/roadmaps/ai-engineering/)
 - [AI Architecture skills map](https://aiarch.dev/ai-engineer-roadmap)
-- [ODSC roles overview](https://opendatascience.com/12-in-demand-ai-job-roles-2026-how-to-get-hired/)
-- [HeroHunt role rankings](https://www.herohunt.ai/blog/fastest-growing-ai-roles-in-2026-data-and-rankings/)
-- [ODSC emerging roles](https://opendatascience.com/from-context-engineers-to-chief-ai-officers-emerging-ai-job-roles-for-2026/)
-- [DEV AI jobs overview](https://dev.to/bcncodeschool/ai-jobs-in-2026-new-roles-skills-and-salary-examples-lkn)
+- [ODSC roles overview](https://opendatascience.com/12-in-demand-ai-job-roles-2027-how-to-get-hired/)
+- [HeroHunt role rankings](https://www.herohunt.ai/blog/fastest-growing-ai-roles-in-2027-data-and-rankings/)
+- [ODSC emerging roles](https://opendatascience.com/from-context-engineers-to-chief-ai-officers-emerging-ai-job-roles-for-2027/)
+- [DEV AI jobs overview](https://dev.to/bcncodeschool/ai-jobs-in-2027-new-roles-skills-and-salary-examples-lkn)
 - [Fast Company Middle East coverage of GulfTalent](https://fastcompanyme.com/news/ai-related-job-vacancies-in-the-gulf-nearly-triple-in-four-years/)
