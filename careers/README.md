@@ -66,7 +66,7 @@ Forward Deployed Engineer (FDE) is not newly invented: [Palantir documented the 
 
 ## Sources
 
-Primary sources are linked next to each claim above. The original roadmap also drew on an unpublished market-analysis write-up by Hesham Haroon (October 2027). Treat its interpretations as context, not independent empirical proof. Read current employer job descriptions for your target role and location: collect 10–20 dated vacancies, separate required from preferred skills, count actual mentions and publish your method rather than generalizing from a handful of examples.
+Primary sources are linked next to each claim above. The original roadmap also drew on an unpublished market-analysis write-up by Hesham Haroon (October 2026). Treat its interpretations as context, not independent empirical proof. Read current employer job descriptions for your target role and location: collect 10–20 dated vacancies, separate required from preferred skills, count actual mentions and publish your method rather than generalizing from a handful of examples.
 
 ### Further reading
 
