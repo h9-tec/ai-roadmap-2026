@@ -12,7 +12,7 @@
   <a href="LICENSE"><img alt="License CC BY 4.0" src="https://img.shields.io/badge/license-CC%20BY%204.0-2a78d6?style=flat-square&labelColor=1c1f26"></a>
 </p>
 
-A project-first roadmap for **people who already program** and want to build, evaluate, and operate reliable LLM applications. It is an applied AI engineering path, not a complete machine-learning research or model-training curriculum. In the [2027 US LinkedIn ranking](https://www.linkedin.com/pulse/linkedin-jobs-rise-2027-25-fastest-growing-roles-us-linkedin-news-dlb1c/), AI Engineer led growth; a [GulfTalent analysis summarized by Fast Company](https://fastcompanyme.com/news/ai-related-job-vacancies-in-the-gulf-nearly-triple-in-four-years/) also documents growing AI-related skill demand in the Gulf. These are market signals, not promises of employment. See [Careers](careers/README.md).
+A project-first roadmap for **people who already program** and want to build, evaluate, and operate reliable LLM applications. It is an applied AI engineering path, not a complete machine-learning research or model-training curriculum. In the [2026 US LinkedIn ranking](https://www.linkedin.com/pulse/linkedin-jobs-rise-2026-25-fastest-growing-roles-us-linkedin-news-dlb1c/), AI Engineer led growth; a [GulfTalent analysis summarized by Fast Company](https://fastcompanyme.com/news/ai-related-job-vacancies-in-the-gulf-nearly-triple-in-four-years/) also documents growing AI-related skill demand in the Gulf. These are market signals, not promises of employment. See [Careers](careers/README.md).
 
 <p align="center">
   <img src="assets/route.svg" alt="Five layers: Foundations, LLM Engineering, Evaluation, Agents, Production" width="100%">
